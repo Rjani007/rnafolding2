@@ -1,0 +1,36 @@
+# Data files
+*.pdb
+*.cif
+*.mmcif
+*.fasta
+*.fa
+data/
+datasets/
+templates/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+models/
+
+# Wheel files
+*.whl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.log
+
+# Kaggle
+/kaggle/
